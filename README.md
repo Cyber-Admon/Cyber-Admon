@@ -26,8 +26,8 @@ I build AI applications for businesses.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/cyber-admon) | [X](https://www.x.com/thebrandadmon) | [Email](mailto:pdfrinceadebayo123@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/thebrandadmon) | [X](https://www.x.com/thebrandadmon) | [Email](mailto:pdfrinceadebayo123@gmail.com)
 
-<a href="https://github.com/Cyber-Admon"><img src="https://github-readme-stats.vercel.app/api?username=Cyber-Admon&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="GitHub stats" /></a>
+<a href="https://github.com/Cyber-Admon"><img src="https://github-readme-stats.vercel.app/api?username=Cyber-Admon&show_icons=true&count_private=true&include_all_commits=true&hide=stars,issues,contribs&hide_rank=true&custom_title=GitHub%20Stats&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="GitHub stats" /></a>
 
-<a href="https://github.com/Cyber-Admon"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cyber-Admon&langs_count=8&layout=compact&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true&custom_title=Top%20Languages" alt="Top languages" /></a>
+<a href="https://github.com/Cyber-Admon"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cyber-Admon&langs_count=8&layout=compact&hide=jupyter%20notebook&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true&custom_title=Top%20Languages" alt="Top languages" /></a>
